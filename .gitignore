@@ -1,0 +1,17 @@
+# Bỏ qua thư mục môi trường ảo
+venv/
+env/
+
+# Bỏ qua cache của Python
+__pycache__/
+*.pyc
+
+# Bỏ qua file ảnh tạm và ảnh kết quả (để đỡ nặng repo)
+temp_cover.jpg
+final_wallpaper.jpg
+
+# Bỏ qua các file hệ thống
+.DS_Store
+Thumbs.db
+
+
